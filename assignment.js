@@ -1,6 +1,6 @@
 const express =require("express")
 const app = express()
-const uuid = require("uuid")
+const uuid = require("uuid").v4()
 const productDb= require("./PRODUCTS.json")
 const fs = require("fs")
 app.use (express.json())
